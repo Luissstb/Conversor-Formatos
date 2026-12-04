@@ -1,0 +1,5 @@
+matricula,kilometraje,electrico,modelo,consumo,plazas
+"1234 ABC",85000,false,"Seat Ibiza",5.4,5
+"5678 DEF",22000,true,"Tesla Model 3",0.0,5
+"9012 GHI",132500,false,"Renault Clio",6.8,5
+

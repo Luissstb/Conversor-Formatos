@@ -1,0 +1,5 @@
+﻿codigo_vuelo,origen,destino,duracion_h,plazas_libres,retrasado
+"IB-310","Madrid","Londres",2.5,34,false
+"VY-202","Barcelona","Roma",1.75,12,true
+"UX-115","Madrid","Nueva York",8.0,0,false
+"AV-044","Bogotá","Madrid",9.5,7,true

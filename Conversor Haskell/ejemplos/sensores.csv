@@ -1,0 +1,5 @@
+﻿sensor_id,temperatura_c,humedad_pct,activo,calibracion,bateria_v
+"S-100",21.5,45.2,true,1.02,3.7
+"S-101",0.0,88.0,false,0.98,3.2
+"S-102",30.75,12.5,true,1.05,3.9
+"S-103",15.0,60.0,false,1.00,3.5

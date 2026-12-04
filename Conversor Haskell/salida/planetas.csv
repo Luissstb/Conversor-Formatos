@@ -1,0 +1,6 @@
+nombre,distancia_ua,radio_km,habitable,lunas,temperatura_media
+"Mercurio",0.39,2439.7,false,0,167.0
+"Venus",0.72,6051.8,false,0,464.0
+"Marte",1.52,3389.5,false,2,-63.0
+"Júpiter",5.2,69911.0,false,95,-145.0
+

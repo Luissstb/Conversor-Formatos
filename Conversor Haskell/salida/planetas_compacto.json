@@ -1,0 +1,2 @@
+[{"nombre":"Mercurio","distancia_ua":0.4,"radio_km":2439.7,"habitable":false,"lunas":0,"temperatura_media":167.0},{"nombre":"Venus","distancia_ua":0.7,"radio_km":6051.8,"habitable":false,"lunas":0,"temperatura_media":464.0},{"nombre":"Marte","distancia_ua":1.5,"radio_km":3389.5,"habitable":false,"lunas":2,"temperatura_media":-63.0},{"nombre":"Júpiter","distancia_ua":5.2,"radio_km":69911.0,"habitable":false,"lunas":95,"temperatura_media":-145.0}]
+

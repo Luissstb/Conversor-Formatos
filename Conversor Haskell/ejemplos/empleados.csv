@@ -1,0 +1,5 @@
+﻿id_empleado,departamento,salario_bruto,tiene_coche,dias_vacaciones,turno
+101,"Recursos Humanos",2450.75,false,22,"Mañana"
+102,"Desarrollo",3120.40,true,18,"Tarde"
+103,"Contabilidad",2780.00,false,20,"Mañana"
+104,"Soporte",1999.99,true,25,"Noche"

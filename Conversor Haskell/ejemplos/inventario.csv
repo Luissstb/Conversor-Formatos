@@ -1,0 +1,5 @@
+﻿referencia,stock_actual,precio_unitario,es_fragil,peso_kg,almacen
+"A-001",150,3.25,false,0.45,"Sevilla"
+"B-014",8,27.90,true,2.10,"Huelva"
+"C-207",64,0.99,false,0.08,"Cádiz"
+"D-330",0,149.50,true,12.75,"Sevilla"

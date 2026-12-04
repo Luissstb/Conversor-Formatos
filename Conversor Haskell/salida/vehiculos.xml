@@ -1,0 +1,27 @@
+<registros>
+  <registro>
+    <matricula>"1234 ABC"</matricula>
+    <kilometraje>85000</kilometraje>
+    <electrico>false</electrico>
+    <modelo>"Seat Ibiza"</modelo>
+    <consumo>5.4</consumo>
+    <plazas>5</plazas>
+  </registro>
+  <registro>
+    <matricula>"5678 DEF"</matricula>
+    <kilometraje>22000</kilometraje>
+    <electrico>true</electrico>
+    <modelo>"Tesla Model 3"</modelo>
+    <consumo>0.0</consumo>
+    <plazas>5</plazas>
+  </registro>
+  <registro>
+    <matricula>"9012 GHI"</matricula>
+    <kilometraje>132500</kilometraje>
+    <electrico>false</electrico>
+    <modelo>"Renault Clio"</modelo>
+    <consumo>6.8</consumo>
+    <plazas>5</plazas>
+  </registro>
+</registros>
+

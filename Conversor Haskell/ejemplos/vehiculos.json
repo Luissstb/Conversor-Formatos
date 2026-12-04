@@ -1,0 +1,26 @@
+﻿[
+  {
+    "matricula": "1234 ABC",
+    "kilometraje": 85000,
+    "electrico": false,
+    "modelo": "Seat Ibiza",
+    "consumo": 5.4,
+    "plazas": 5
+  },
+  {
+    "electrico": true,
+    "modelo": "Tesla Model 3",
+    "plazas": 5,
+    "matricula": "5678 DEF",
+    "consumo": 0.0,
+    "kilometraje": 22000
+  },
+  {
+    "kilometraje": 132500,
+    "matricula": "9012 GHI",
+    "consumo": 6.8,
+    "electrico": false,
+    "modelo": "Renault Clio",
+    "plazas": 5
+  }
+]

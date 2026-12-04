@@ -1,0 +1,26 @@
+﻿[
+  {
+    "titulo": "Álgebra lineal",
+    "paginas": 320,
+    "prestado": false,
+    "genero": "Matemáticas",
+    "peso_kg": 0.85,
+    "edicion": 2
+  },
+  {
+    "genero": "Historia",
+    "edicion": 1,
+    "titulo": "La España medieval",
+    "peso_kg": 1.2,
+    "paginas": 480,
+    "prestado": true
+  },
+  {
+    "prestado": false,
+    "titulo": "Programación funcional",
+    "edicion": 3,
+    "paginas": 260,
+    "genero": "Informática",
+    "peso_kg": 0.65
+  }
+]

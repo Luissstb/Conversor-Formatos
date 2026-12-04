@@ -1,0 +1,35 @@
+[
+  {
+    "id_empleado": 101,
+    "departamento": "Recursos Humanos",
+    "salario_bruto": 2450.75,
+    "tiene_coche": false,
+    "dias_vacaciones": 22,
+    "turno": "Mañana"
+  },
+  {
+    "id_empleado": 102,
+    "departamento": "Desarrollo",
+    "salario_bruto": 3120.4,
+    "tiene_coche": true,
+    "dias_vacaciones": 18,
+    "turno": "Tarde"
+  },
+  {
+    "id_empleado": 103,
+    "departamento": "Contabilidad",
+    "salario_bruto": 2780.0,
+    "tiene_coche": false,
+    "dias_vacaciones": 20,
+    "turno": "Mañana"
+  },
+  {
+    "id_empleado": 104,
+    "departamento": "Soporte",
+    "salario_bruto": 1999.99,
+    "tiene_coche": true,
+    "dias_vacaciones": 25,
+    "turno": "Noche"
+  }
+]
+
