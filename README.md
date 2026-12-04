@@ -98,8 +98,4 @@ Comparativa medida procesando un lote de 12 ficheros en ejecución multicore (`+
 | **Secuencial** (`conversor`) | 17,55 ms | 1,00× |
 | **Paralelo** (`conversor_paralelo`) | 8,08 ms | **2,17×** |
 
----
 
-## Autor
-
-**Luis Torvisco Bermejo** — Proyecto desarrollado para la asignatura *Modelos Avanzados de Computación* (Universidad de Huelva).
